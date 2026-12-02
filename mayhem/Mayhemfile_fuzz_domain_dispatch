@@ -1,0 +1,9 @@
+project: savantenvs/Hippy
+target: fuzz_domain_dispatch
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_domain_dispatch/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_domain_dispatch
+    libfuzzer: true
+    timeout: 5

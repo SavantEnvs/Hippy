@@ -1,0 +1,9 @@
+project: savantenvs/Hippy
+target: fuzz_string_view
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_string_view/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_string_view
+    libfuzzer: true
+    timeout: 5

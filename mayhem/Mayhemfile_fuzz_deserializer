@@ -1,0 +1,9 @@
+project: savantenvs/Hippy
+target: fuzz_deserializer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_deserializer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_deserializer
+    libfuzzer: true
+    timeout: 5

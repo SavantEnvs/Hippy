@@ -1,0 +1,3 @@
+{"id":1,"method":"DOM.enable","params":{}}
+{"id":2,"method":"DOM.getBoxModel","params":{"nodeId":3}}
+{"id":3,"method":"CSS.setStyleTexts","params":{"edits":[{"styleSheetId":3,"range":{"startLine":0,"startColumn":0,"endLine":0,"endColumn":5},"text":"width: 10px;"}]}}
