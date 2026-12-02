@@ -1,0 +1,9 @@
+project: savantenvs/Hippy
+target: fuzz_frame_codec
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_frame_codec/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_frame_codec
+    libfuzzer: true
+    timeout: 5

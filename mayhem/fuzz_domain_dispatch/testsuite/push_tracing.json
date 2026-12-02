@@ -1,0 +1,2 @@
+{"id":10,"method":"DOM.pushNodesByBackendIdsToFrontend","params":{"backendNodeIds":[1,2]}}
+{"id":11,"method":"Tracing.start","params":{}}

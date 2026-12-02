@@ -1,0 +1,3 @@
+{"id":4,"method":"TDFInspector.getRenderTree","params":{}}
+{"id":5,"method":"TDFPerformance.start","params":{}}
+{"id":6,"method":"TDF_Runtime.updateContextInfo","params":{"contextName":"x"}}
